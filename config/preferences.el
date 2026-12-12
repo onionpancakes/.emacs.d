@@ -8,7 +8,7 @@
 (setq ring-bell-function 'ignore)
 
 ;; Show line numbers
-(global-linum-mode t)
+(global-display-line-numbers-mode 1)
 
 ;; Show matching parens
 (show-paren-mode 1)
